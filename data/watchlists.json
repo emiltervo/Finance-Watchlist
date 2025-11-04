@@ -1,0 +1,23 @@
+{
+  "watchlists": {
+    "QRUTZ": [
+      "MSTR",
+      "BMNR",
+      "FIGR",
+      "USAR",
+      "UUUU",
+      "REMX",
+      "UCU.V"
+    ],
+    "TERV": [
+      "PLTR",
+      "TSLA",
+      "OKLO",
+      "CAT",
+      "AMD",
+      "ETH-USD",
+      "BTC-USD"
+    ]
+  },
+  "current": "QRUTZ"
+}
